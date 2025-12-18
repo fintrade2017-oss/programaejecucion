@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Legado de la Porcada - Luxury Ecoresort in Panama</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #D4AF37; /* Dorado */
+            line-height: 1.6;
+            transition: opacity 0.3s ease;
+            /* --- ESTILOS DE FONDO --- */
+            background-image: url('https://z-cdn-media.chatglm.cn/files/277ea38b-c109-4e1f-a866-02463c659635.jpg?auth_key=1866069458-f7b44ee7794b425a80a6f24fd847d756-0-351439c4aeaecc084546db9615c77ce9');
+            background-size: cover;
+            background-position: center center;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+        }
+
+        /* Capa oscura semitransparente sobre la imagen de fondo para mejorar la legibilidad */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.65); /* Ajusta la opacidad aquí (0.7 = 70% de negro) */
+            z-index: -1;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            border-bottom: 2px solid #D4AF37;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .language-toggle {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: transparent;
+            color: #D4AF37;
+            border: 2px solid #D4AF37;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .language-toggle:hover {
+            background-color: #D4AF37;
+            color: #000;
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.5);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            font-style: italic;
+            color: #B8941F; /* Dorado más oscuro */
+        }
+        
+        .logos-section {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+            padding: 30px 0;
+            /* Fondo semitransparente para "flotar" sobre la imagen */
+            background-color: rgba(17, 17, 17, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+        }
+        
+        .logo-item {
+            text-align: center;
+            margin: 20px;
+            flex: 1;
+            min-width: 200px;
+        }
+        
+        .logo-item img {
+            max-width: 180px;
+            height: auto;
+            transition: transform 0.3s ease;
+            filter: drop-shadow(0px 0px 5px rgba(0,0,0,0.5));
+        }
+        
+        .logo-item img:hover {
+            transform: scale(1.05);
+        }
+        
+        .logo-caption {
+            margin-top: 10px;
+            font-size: 0.9rem;
+            color: #D4AF37;
+        }
+        
+        .links-section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .project-links {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .project-link {
+            display: block;
+            /* Fondo semitransparente para "flotar" sobre la imagen */
+            background-color: rgba(17, 17, 17, 0.8);
+            color: #D4AF37;
+            text-decoration: none;
+            padding: 20px 30px;
+            border-radius: 5px;
+            border: 1px solid #D4AF37;
+            transition: all 0.3s ease;
+            text-align: center;
+            font-size: 1.2rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .project-link:before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.2), transparent);
+            transition: 0.5s;
+        }
+        
+        .project-link:hover:before {
+            left: 100%;
+        }
+        
+        .project-link:hover {
+            background-color: #D4AF37;
+            color: #000;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+        
+        .link-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background-color: #D4AF37;
+            color: #000;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 2px solid #D4AF37;
+            margin-top: 50px;
+        }
+        
+        .copyright {
+            font-size: 0.9rem;
+            color: #B8941F;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .logos-section {
+                flex-direction: column;
+            }
+            
+            .logo-item {
+                margin: 15px 0;
+            }
+
+            .language-toggle {
+                position: static;
+                display: block;
+                margin: 0 auto 20px auto;
+                width: 100px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <button class="language-toggle" onclick="toggleLanguage()">EN</button>
+            <h1 data-es="El Legado de la Porcada" data-en="The Legacy of Porcada">El Legado de la Porcada</h1>
+            <p class="subtitle">Luxury Ecoresort in Panama</p>
+        </header>
+        
+        <section class="logos-section">
+            <div class="logo-item">
+                <img src="legado.png" alt="El Legado de la Porcada">
+                <p class="logo-caption" data-es="Nombre del Proyecto" data-en="Project Name">Nombre del Proyecto</p>
+            </div>
+            
+            <div class="logo-item">
+                <img src="takyma.png" alt="Takyma">
+                <p class="logo-caption" data-es="Promotor del Proyecto" data-en="Project Promoter">Promotor del Proyecto</p>
+            </div>
+            
+            <div class="logo-item">
+                <img src="capitol.png" alt="Capitol">
+                <p class="logo-caption" data-es="Project Manager" data-en="Project Manager">Project Manager</p>
+            </div>
+            
+            <div class="logo-item">
+                <img src="activa.png" alt="Activa">
+                <p class="logo-caption" data-es="Consultora Local" data-en="Local Consultant">Consultora Local</p>
+            </div>
+        </section>
+        
+        <section class="links-section">
+            <h2 class="section-title" data-es="Documentación del Proyecto" data-en="Project Documentation">Documentación del Proyecto</h2>
+            
+            <div class="project-links">
+                <a href="costes.html" class="project-link">
+                    <span class="link-number">1</span>
+                    <span data-es="Cálculo de Inversión Total" data-en="Total Investment Calculation">Cálculo de Inversión Total</span>
+                </a>
+                
+                <a href="desarrolloporcada.html" class="project-link">
+                    <span class="link-number">2</span>
+                    <span data-es="Transformación de la Isla y Fases de Obra" data-en="Island Transformation and Construction Phases">Transformación de la Isla y Fases de Obra</span>
+                </a>
+                
+                <a href="proveedorestakyma.html" class="project-link">
+                    <span class="link-number">3</span>
+                    <span data-es="Industriales Internacionales para el Proyecto" data-en="International Industries for the Project">Industriales Internacionales para el Proyecto</span>
+                </a>
+            </div>
+        </section>
+        
+        <footer>
+            <p class="copyright">© 2025 Takyma Investment Pioneer</p>
+        </footer>
+    </div>
+
+    <script>
+        const langButton = document.querySelector('.language-toggle');
+        const htmlElement = document.documentElement;
+        let currentLang = 'es';
+
+        function toggleLanguage() {
+            // Fade out effect
+            document.body.style.opacity = '0.5';
+
+            setTimeout(() => {
+                if (currentLang === 'es') {
+                    // Change to English
+                    currentLang = 'en';
+                    htmlElement.setAttribute('lang', 'en');
+                    langButton.textContent = 'ES';
+                    
+                    // Update all translatable elements
+                    document.querySelectorAll('[data-en]').forEach(element => {
+                        element.textContent = element.getAttribute('data-en');
+                    });
+
+                } else {
+                    // Change to Spanish
+                    currentLang = 'es';
+                    htmlElement.setAttribute('lang', 'es');
+                    langButton.textContent = 'EN';
+
+                    // Update all translatable elements
+                    document.querySelectorAll('[data-es]').forEach(element => {
+                        element.textContent = element.getAttribute('data-es');
+                    });
+                }
+                // Fade in effect
+                document.body.style.opacity = '1';
+            }, 150); // Duration of the fade effect
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Isla Porcada</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        /* Header and Logo */
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #c9a227;
+            padding-bottom: 20px;
+        }
+
+        #logo {
+            max-width: 150px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+
+        h1, h2, h3 {
+            color: #1a1a1a; /* Negro para los títulos */
+            font-weight: 600;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin: 0;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 40px;
+            border-bottom: 1px solid #e0e0e0;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            font-size: 1.4em;
+            color: #c9a227; /* Dorado para los subtítulos */
+            margin-top: 25px;
+        }
+
+        /* Translation Button */
+        #translate-btn {
+            background-color: #1a1a1a;
+            color: #ffffff;
+            border: 2px solid #c9a227;
+            padding: 12px 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        #translate-btn:hover {
+            background-color: #c9a227;
+            color: #1a1a1a;
+        }
+
+        /* Content Sections */
+        .language-content {
+            display: block;
+        }
+
+        .language-content.hidden {
+            display: none;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #1a1a1a;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-weight: bold;
+            color: #1a1a1a;
+            font-size: 0.9em;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <img id="logo" src="https://z-cdn-media.chatglm.cn/files/269810be-e713-4aee-9ab4-67d8b8c6ede0.jpg?auth_key=1866055685-efcc1d595c1b41caafd96b83869b947e-0-1dcdd981bf23833123f29dca045b90d4" alt="Logo Legado de la Porcada">
+            <h1 id="main-title">Proyecto Urbanístico Isla Porcada</h1>
+            <button id="translate-btn">View in English</button>
+        </div>
+
+        <!-- Contenido en Español -->
+        <div id="es-content" class="language-content">
+            <h2>URBANIZACIÓN ECODISCRETA Y REGENERACIÓN EN ISLA PORCADA</h2>
+            <h3>1. Minimización de la Huella y Diseño Orgánico</h3>
+            <ul>
+                <li><strong>Trazado de Caminos Orgánico y Sensible:</strong> Los caminos seguirán las curvas naturales del terreno y los flujos de agua, evitando áreas sensibles. Se realizarán estudios de impacto ambiental previos.</li>
+                <li><strong>Corredores Ecológicos:</strong> Mantenimiento de selva virgen ininterrumpida entre localizaciones. Construcción de senderos limitados para el acceso.</li>
+                <li><strong>Construcción sobre Pilotes o Elevada:</strong> Infraestructuras elevadas sobre pilotes para permitir el paso de la vegetación y la vida silvestre.</li>
+            </ul>
+            <h3>2. Infraestructura de Transporte y Movilidad</h3>
+            <ul>
+                <li><strong>Vehículos Eléctricos Exclusivos:</strong> Uso de carros de golf eléctricos y e-bikes como único medio de transporte mecanizado.</li>
+                <li><strong>Senderos Naturales:</strong> Priorización de senderos de material permeable (grava, madera reciclada).</li>
+                <li><strong>Muelles y Pontones Flotantes:</strong> Estructuras flotantes o sobre pilotes para minimizar la alteración del fondo marino.</li>
+            </ul>
+            <h3>3. Gestión del Agua y Residuos</h3>
+            <ul>
+                <li><strong>Sistemas de Tratamiento de Aguas Residuales Avanzados:</strong> Plantas de tratamiento de vanguardia para garantizar agua limpia. Reutilización para riego.</li>
+                <li><strong>Recolección de Agua de Lluvia:</strong> Sistemas de recolección en todos los edificios.</li>
+                <li><strong>Gestión Integral de Residuos:</strong> Reducción en origen, separación y reciclaje, compostaje, y traslado responsable de no reciclables.</li>
+            </ul>
+            <h3>4. Energía y Redes</h3>
+            <ul>
+                <li><strong>Energías Renovables:</strong> Inversión en paneles solares y micro-turbinas eólicas de bajo impacto.</li>
+                <li><strong>Redes Enterradas:</strong> Instalación subterránea de cables y tuberías para evitar impacto visual y fragmentación.</li>
+                <li><strong>Iluminación de Bajo Impacto:</strong> Iluminación exterior mínima, de bajo consumo (LED cálido), direccional y con sensores.</li>
+            </ul>
+            <h3>5. Restauración Ecológica y Biodiversidad</h3>
+            <ul>
+                <li><strong>Reforestación y Revegetación:</strong> Programas de reforestación con especies nativas.</li>
+                <li><strong>Estudios de Fauna:</strong> Identificación de rutas de movimiento para evitar barreras críticas.</li>
+                <li><strong>Programa de Conservación:</strong> Inversión en programas de conservación con posible biólogo residente.</li>
+            </ul>
+            <h3>6. Materiales de Construcción</h3>
+            <ul>
+                <li><strong>Materiales Locales y Sostenibles:</strong> Uso de maderas certificadas, piedra local, bambú y otros materiales naturales.</li>
+                <li><strong>Técnicas de Construcción de Bajo Impacto:</strong> Minimización de maquinaria pesada y técnicas constructivas que reduzcan residuos.</li>
+            </ul>
+            <h2>FACTORES CLAVE Y ESTIMACIÓN DE COSTES</h2>
+            <h3>Factores Clave que Influyen en el Coste Bruto</h3>
+            <ul>
+                <li><strong>Tipo de Proyecto:</strong> Nueva construcción con altos estándares de sostenibilidad y lujo.</li>
+                <li><strong>Ubicación Remota:</strong> Costos elevados de transporte y logística.</li>
+                <li><strong>Construcción sobre Agua/Manglares:</strong> Técnicas y materiales especializados y costosos.</li>
+                <li><strong>Sostenibilidad y Tecnología:</strong> Inversión significativa en energía, agua y movilidad.</li>
+                <li><strong>Lujo Extremo:</strong> Acabados de alta calidad y personalización.</li>
+                <li><strong>Infraestructuras Adicionales:</strong> Pista de aterrizaje, puerto, centro de relax.</li>
+            </ul>
+            <h3>Estimación del Costo Bruto Total del Proyecto</h3>
+            <p>Considerando 160 unidades de alojamiento y las infraestructuras comunes, el coste bruto total del proyecto se estima en el rango de:</p>
+            <p><strong>$90,000,000 USD a $250,000,000+ USD</strong></p>
+            <h3>Coste de Urbanización Ecológica (sin edificios de alojamiento)</h3>
+            <p>Incluyendo pista de aterrizaje, estudios, caminos, gestión de recursos y restauración, el coste se estima en:</p>
+            <p><strong>$61,500,000 USD a $183,000,000+ USD</strong></p>
+        </div>
+
+        <!-- Contenido en Inglés -->
+        <div id="en-content" class="language-content hidden">
+            <h2>ECO-DISCRETE URBANIZATION AND REGENERATION ON PORCADA ISLAND</h2>
+            <h3>1. Minimizing Footprint and Organic Design</h3>
+            <ul>
+                <li><strong>Organic and Sensitive Pathway Layout:</strong> Paths will follow the natural curves of the terrain and water flows, avoiding sensitive areas. Comprehensive environmental impact studies will be conducted beforehand.</li>
+                <li><strong>Ecological Corridors:</strong> Maintaining uninterrupted virgin jungle between locations. Construction of limited access trails.</li>
+                <li><strong>Piling or Elevated Construction:</strong> Infrastructure raised on piles to allow for the passage of vegetation and wildlife.</li>
+            </ul>
+            <h3>2. Transportation and Mobility Infrastructure</h3>
+            <ul>
+                <li><strong>Exclusive Electric Vehicles:</strong> Use of electric golf carts and e-bikes as the only mechanized means of transport.</li>
+                <li><strong>Natural Trails:</strong> Prioritization of permeable material trails (gravel, recycled wood).</li>
+                <li><strong>Floating Piers and Docks:</strong> Floating or pile-supported structures to minimize seabed alteration.</li>
+            </ul>
+            <h3>3. Water and Waste Management</h3>
+            <ul>
+                <li><strong>Advanced Wastewater Treatment Systems:</strong> State-of-the-art treatment plants to ensure clean water. Reuse for irrigation.</li>
+                <li><strong>Rainwater Harvesting:</strong> Collection systems implemented in all buildings.</li>
+                <li><strong>Comprehensive Waste Management:</strong> Source reduction, separation and recycling, composting, and responsible transfer of non-recyclables.</li>
+            </ul>
+            <h3>4. Energy and Networks</h3>
+            <ul>
+                <li><strong>Renewable Energies:</strong> Investment in solar panels and low-impact micro-wind turbines.</li>
+                <li><strong>Underground Networks:</strong> Underground installation of cables and pipes to avoid visual impact and fragmentation.</li>
+                <li><strong>Low-Impact Lighting:</strong> Minimal exterior lighting, low consumption (warm LED), directional, and with sensors.</li>
+            </ul>
+            <h3>5. Ecological Restoration and Biodiversity</h3>
+            <ul>
+                <li><strong>Reforestation and Revegetation:</strong> Reforestation programs with native species.</li>
+                <li><strong>Fauna Studies:</strong> Identification of movement routes to avoid critical barriers.</li>
+                <li><strong>Conservation Program:</strong> Investment in conservation programs, possibly with a resident biologist.</li>
+            </ul>
+            <h3>6. Construction Materials</h3>
+            <ul>
+                <li><strong>Local and Sustainable Materials:</strong> Use of certified wood, local stone, bamboo, and other natural materials.</li>
+                <li><strong>Low-Impact Construction Techniques:</strong> Minimization of heavy machinery and construction techniques that reduce waste.</li>
+            </ul>
+            <h2>KEY FACTORS AND COST ESTIMATION</h2>
+            <h3>Key Factors Influencing Gross Cost</h3>
+            <ul>
+                <li><strong>Project Type:</strong> New construction with high standards of sustainability and luxury.</li>
+                <li><strong>Remote Location:</strong> High costs of transportation and logistics.</li>
+                <li><strong>Water/Mangrove Construction:</strong> Specialized and costly techniques and materials.</li>
+                <li><strong>Sustainability and Technology:</strong> Significant investment in energy, water, and mobility.</li>
+                <li><strong>Extreme Luxury:</strong> High-quality finishes and customization.</li>
+                <li><strong>Additional Infrastructure:</strong> Airstrip, port, relaxation center.</li>
+            </ul>
+            <h3>Estimated Total Gross Cost of the Project</h3>
+            <p>Considering 160 accommodation units and common infrastructure, the total gross project cost is estimated in the range of:</p>
+            <p><strong>$90,000,000 USD to $250,000,000+ USD</strong></p>
+            <h3>Cost of Ecological Urbanization (excluding accommodation buildings)</h3>
+            <p>Including the airstrip, studies, roads, resource management, and restoration, the cost is estimated at:</p>
+            <p><strong>$61,500,000 USD to $183,000,000+ USD</strong></p>
+        </div>
+
+        <div class="footer">
+            <p>© 2025 TAKYMA INVESTMENT PIONEER</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            const esContent = document.getElementById('es-content');
+            const enContent = document.getElementById('en-content');
+            const translateBtn = document.getElementById('translate-btn');
+            const mainTitle = document.getElementById('main-title');
+
+            if (esContent.classList.contains('hidden')) {
+                // Currently showing English, switch to Spanish
+                esContent.classList.remove('hidden');
+                enContent.classList.add('hidden');
+                translateBtn.textContent = 'View in English';
+                mainTitle.textContent = 'Proyecto Urbanístico Isla Porcada';
+            } else {
+                // Currently showing Spanish, switch to English
+                esContent.classList.add('hidden');
+                enContent.classList.remove('hidden');
+                translateBtn.textContent = 'Ver en Español';
+                mainTitle.textContent = 'Porcada Island Urban Planning Project';
+            }
+        }
+
+        // Add event listener to the button
+        document.getElementById('translate-btn').addEventListener('click', toggleLanguage);
+    </script>
+
+</body>
+</html>

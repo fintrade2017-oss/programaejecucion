@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Inversión - El Legado de la Porcada</title>
+    <style>
+        /* --- Estilos Generales y Paleta de Colores --- */
+        :root {
+            --bg-color: #000000;
+            --text-color: #D4AF37; /* Dorado */
+            --border-color: #B8941F; /* Dorado más oscuro */
+            --hover-color: #FFD700; /* Dorado más brillante */
+            --footer-text-color: #A0A0A0;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Contenedor Principal --- */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px 40px;
+            background-color: rgba(0, 0, 0, 0.5);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(212, 175, 55, 0.2);
+        }
+
+        /* --- Cabecera con Logo y Traductor --- */
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 30px;
+        }
+
+        .logo img {
+            max-width: 180px;
+            height: auto;
+        }
+
+        .lang-btn {
+            background-color: var(--text-color);
+            color: var(--bg-color);
+            border: none;
+            padding: 10px 20px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .lang-btn:hover {
+            background-color: var(--hover-color);
+        }
+
+        /* --- Contenido del Plan de Inversión --- */
+        h1, h2, h3 {
+            text-align: center;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 2.2em;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-top: 40px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h3 {
+            font-size: 1.4em;
+            margin-top: 30px;
+        }
+        
+        p, li {
+            font-size: 1.05em;
+        }
+
+        ul {
+            list-style-type: '✦ ';
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: var(--hover-color);
+        }
+
+        a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        a:hover {
+            color: var(--hover-color);
+            text-decoration: underline;
+        }
+        
+        .cost-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 5px 0;
+        }
+
+        .total-section {
+            margin-top: 40px;
+            padding: 20px;
+            border: 2px solid var(--border-color);
+            border-radius: 8px;
+            background-color: rgba(212, 175, 55, 0.05);
+        }
+        
+        .total-section h2 {
+            border: none;
+            margin-top: 0;
+        }
+
+        .total-item {
+            font-size: 1.2em;
+            font-weight: bold;
+            text-align: right;
+            margin-top: 15px;
+        }
+
+        /* --- Pie de Página --- */
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.9em;
+            color: var(--footer-text-color);
+        }
+        
+        .footer-links {
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+        
+        .footer-links li {
+            margin-bottom: 8px;
+        }
+
+        /* --- Diseño Responsivo --- */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px 20px;
+            }
+            .header {
+                flex-direction: column;
+                gap: 15px;
+            }
+            h1 { font-size: 1.9em; }
+            h2 { font-size: 1.5em; }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- CABECERA -->
+        <header class="header">
+            <div class="logo">
+                <!-- >>>> REEMPLAZA AQUÍ LA URL DEL LOGO <<<< -->
+                <img src="https://via.placeholder.com/180x80.png?text=Takyma+Logo" alt="Takyma Investment Pioneer Logo">
+            </div>
+            <button id="langToggle" class="lang-btn">EN</button>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+            <h1 data-es="PLAN DE INVERSION PROYECTO EL LEGADO DE LA PORCADA" data-en="INVESTMENT PLAN PROJECT THE PORCADA LEGACY">
+                PLAN DE INVERSION PROYECTO EL LEGADO DE LA PORCADA
+            </h1>
+
+            <h2 data-es="ADQUISICION DE ISLA PORCADA (INMUEBLE)" data-en="ACQUISITION OF PORCADA ISLAND (PROPERTY)">
+                ADQUISICION DE ISLA PORCADA (INMUEBLE)
+            </h2>
+            <ul>
+                <li>
+                    <span data-es="Precio de compra de la Isla Porcada" data-en="Purchase price of Porcada Island">Precio de compra de la Isla Porcada</span> ………………………
+                    <strong>10.800.000 Usd</strong>
+                </li>
+                <li>
+                    <span data-es="Impuesto transferencia de Bienes 2%" data-en="Property Transfer Tax 2%">Impuesto transferencia de Bienes 2%</span> ...............................
+                    <strong>216.000 Usd</strong>.
+                </li>
+                <li>
+                    <span data-es="Impuesto de Retención de Capital 3%" data-en="Capital Gains Withholding Tax 3%">Impuesto de Retención de Capital 3%</strong> …………………
+                    <strong>324.000 Usd</strong> <span data-es="(Retención al vendedor)" data-en="(Withheld from seller)">(Retención al vendedor)</span>
+                </li>
+                <li>
+                    <span data-es="Gastos Notariales y de Registro Público (0,5 al 1%)" data-en="Notary and Public Registry Fees (0.5% to 1%)">Gastos Notariales y de Registro Público (0,5 al 1%)</strong>………
+                    <strong>108.000 Usd</strong>
+                </li>
+            </ul>
+            <p data-es="Total gastos sin honorarios de abogados ascendería a 11.124.000 Usd y deberemos de practicar una retención en concepto de Impuesto de Retención de Capital ascendiendo a 324.000 Usd." data-en="Total costs without legal fees would amount to 11,124,000 USD, and a withholding tax of 324,000 USD must be applied.">
+                Total gastos sin honorarios de abogados ascendería a <strong>11.124.000 Usd</strong> y deberemos de practicar una retención en concepto de Impuesto de Retención de Capital ascendiendo a <strong>324.000 Usd</strong>.
+            </p>
+
+            <h2 data-es="Costo Total Estimado de Estudios y Profesionales (Fases Iniciales y Diseño)" data-en="Total Estimated Cost of Studies and Professionals (Initial Phases and Design)">
+                Costo Total Estimado de Estudios y Profesionales (Fases Iniciales y Diseño)
+            </h2>
+            <p data-es="Sumando los rangos de todos estos profesionales y estudios:" data-en="Summing the ranges of all these professionals and studies:">
+                Sumando los rangos de todos estos profesionales y estudios:
+            </p>
+            <ul>
+                <li data-es="Abogados: $250,000 - $700,000 USD" data-en="Lawyers: $250,000 - $700,000 USD"><strong>Abogados:</strong> $250,000 - $700,000 USD</li>
+                <li data-es="Arquitectos (Fase Inicial): $1,000,000 - $3,000,000 USD" data-en="Architects (Initial Phase): $1,000,000 - $3,000,000 USD"><strong>Arquitectos (Fase Inicial):</strong> $1,000,000 - $3,000,000 USD</li>
+                <li data-es="Consultores de Factibilidad: $100,000 - $300,000 USD" data-en="Feasibility Consultants: $100,000 - $300,000 USD"><strong>Consultores de Factibilidad:</strong> $100,000 - $300,000 USD</li>
+                <li data-es="Ingenieros (Fase Inicial): $1,000,000 - $3,000,000 USD" data-en="Engineers (Initial Phase): $1,000,000 - $3,000,000 USD"><strong>Ingenieros (Fase Inicial):</strong> $1,000,000 - $3,000,000 USD</li>
+                <li data-es="Consultores Ambientales/Biólogos: $200,000 - $600,000 USD" data-en="Environmental Consultants/Biologists: $200,000 - $600,000 USD"><strong>Consultores Ambientales/Biólogos:</strong> $200,000 - $600,000 USD</li>
+                <li data-es="Consultores de Seguridad: $50,000 - $150,000 USD" data-en="Security Consultants: $50,000 - $150,000 USD"><strong>Consultores de Seguridad:</strong> $50,000 - $150,000 USD</li>
+                <li data-es="Cost Consultant: $50,000 - $150,000 USD" data-en="Cost Consultant: $50,000 - $150,000 USD"><strong>Cost Consultant:</strong> $50,000 - $150,000 USD</li>
+                <li data-es="Otros Especialistas: $100,000 - $300,000 USD" data-en="Other Specialists: $100,000 - $300,000 USD"><strong>Otros Especialistas:</strong> $100,000 - $300,000 USD</li>
+            </ul>
+            <p>
+                <strong data-es="Rango de Costo Total Estimado para Estudios y Honorarios Profesionales:" data-en="Estimated Total Cost Range for Studies and Professional Fees:">
+                    Rango de Costo Total Estimado para Estudios y Honorarios Profesionales:
+                </strong>
+            </p>
+            <p style="text-align: center; font-size: 1.3em; font-weight: bold;">
+                Entre <strong>$2,750,000 USD</strong> y <strong>$8,200,000 USD</strong>.
+            </p>
+
+            <h2 data-es="Coste de Construcción del ECORESORT LA PORCADA" data-en="Construction Cost of the LA PORCADA ECORESORT">
+                Coste de Construcción del ECORESORT LA PORCADA
+            </h2>
+            <p data-es="Rango de coste de construcción, del ECORESORT LA PORCADA, asciende incluyendo marina, actualización de la pista de aterrizaje, 50 villas de lujo, 50 cabañas sobre el mar, un hotel boutique de luxe, dos villas para 30 personas cada una, un centro de terapias naturales, elementos de generación de energía, paisajismo, elementos de navegación, etc." data-en="The construction cost range for the LA PORCADA ECORESORT, including a marina, airstrip upgrade, 50 luxury villas, 50 over-the-water bungalows, a boutique luxury hotel, two villas for 30 people each, a natural therapy center, power generation elements, landscaping, navigation elements, etc.">
+                Rango de coste de construcción, del ECORESORT LA PORCADA, asciende incluyendo marina, actualización de la pista de aterrizaje, 50 villas de lujo, 50 cabañas sobre el mar, un hotel boutique de luxe, dos villas para 30 personas cada una, un centro de terapias naturales, elementos de generación de energía, paisajismo, elementos de navegación, etc.
+            </p>
+            <p style="text-align: center; font-size: 1.3em; font-weight: bold;">
+                El presupuesto asciende a <strong>470.000.000 USD</strong>
+            </p>
+
+            <!-- SECCIÓN DE SUMA TOTAL -->
+            <div class="total-section">
+                <h2 data-es="RESUMEN DE INVERSIÓN ESTIMADA" data-en="SUMMARY OF ESTIMATED INVESTMENT">
+                    RESUMEN DE INVERSIÓN ESTIMADA
+                </h2>
+                <div class="cost-item">
+                    <span data-es="Adquisición y Gastos Iniciales" data-en="Acquisition and Initial Costs">Adquisición y Gastos Iniciales:</span>
+                    <strong>11.448.000 USD</strong>
+                </div>
+                <div class="cost-item">
+                    <span data-es="Estudios y Profesionales (Rango)" data-en="Studies and Professionals (Range)">Estudios y Profesionales (Rango):</span>
+                    <strong>2.750.000 - 8.200.000 USD</strong>
+                </div>
+                <div class="cost-item">
+                    <span data-es="Construcción del Ecoresort" data-en="Ecoresort Construction">Construcción del Ecoresort:</span>
+                    <strong>470.000.000 USD</strong>
+                </div>
+                <hr style="border-color: var(--border-color); margin: 20px 0;">
+                <div class="total-item">
+                    <span data-es="INVERSIÓN TOTAL ESTIMADA DEL PROYECTO:" data-en="TOTAL ESTIMATED PROJECT INVESTMENT:">
+                        INVERSIÓN TOTAL ESTIMADA DEL PROYECTO:
+                    </span><br>
+                    <span style="font-size: 1.5em; color: var(--hover-color);">
+                        484.198.000 USD - 489.648.000 USD
+                    </span>
+                </div>
+            </div>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="footer">
+            <p data-es="Pueden ver toda la información en los siguientes enlaces:" data-en="You can see all the information at the following links:">
+                Pueden ver toda la información en los siguientes enlaces:
+            </p>
+            <ul class="footer-links">
+                <li><a href="https://takymahub.netlify.app/" target="_blank">Takyma Hub</a></li>
+                <li><a href="https://webtakinves.netlify.app/" target="_blank">Sociedad Promotora</a></li>
+                <li><a href="https://ellegadodelaporcada.netlify.app/" target="_blank">El Legado de la Porcada</a></li>
+                <li><a href="https://developmentlaporcada.netlify.app/" target="_blank">Desarrollo Detallado</a></li>
+            </ul>
+            <p style="margin-top: 20px;">
+                © 2025 Takyma Investment Pioneer
+            </p>
+        </footer>
+    </div>
+
+    <script>
+        // --- Lógica de Traducción ---
+        const langButton = document.getElementById('langToggle');
+        const elementsToTranslate = document.querySelectorAll('[data-en]');
+
+        // Guardar el texto original (español) si no está guardado
+        elementsToTranslate.forEach(el => {
+            if (!el.hasAttribute('data-es')) {
+                el.setAttribute('data-es', el.innerText.trim());
+            }
+        });
+
+        langButton.addEventListener('click', () => {
+            const currentLang = langButton.innerText;
+
+            if (currentLang === 'EN') {
+                // Cambiar a Inglés
+                elementsToTranslate.forEach(el => {
+                    el.innerText = el.getAttribute('data-en');
+                });
+                langButton.innerText = 'ES';
+                document.documentElement.lang = 'en';
+            } else {
+                // Cambiar a Español
+                elementsToTranslate.forEach(el => {
+                    el.innerText = el.getAttribute('data-es');
+                });
+                langButton.innerText = 'EN';
+                document.documentElement.lang = 'es';
+            }
+        });
+    </script>
+
+</body>
+</html>
